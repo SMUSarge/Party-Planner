@@ -1,3 +1,11 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+}
+
 ul {
   list-style-type: none;
   padding: 0;
@@ -7,6 +15,13 @@ li {
   margin: 0.5em 0;
   padding: 0.5em 0;
   border-bottom: 1px solid #ccc;
+
+  cursor: pointer;
+}
+
+.selected {
+  background-color: lightgray;
+  cursor: pointer;
 }
 
 .party-section {
@@ -14,4 +29,5 @@ li {
   padding: 1em;
   border: 1px solid black;
   border-radius: 4px;
+  background-color: orange;
 }
