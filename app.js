@@ -24,11 +24,9 @@ async function getParties() {
 async function getParty(id) {
   try {
     const response = await fetch(API + "/" + id);
-    console.log(response);
     const data = await response.json();
     selectedParty = data.data;
-    // console.log("Fetching party with ID:" + id);
-    // console.log("Fetched party:" + selectedParty);
+    render();
   } catch (error) {
     console.error(error);
   }
@@ -58,7 +56,7 @@ function PartyDetails() {
     return $details;
   }
   const $details = document.createElement("section");
-  // $details.classList.add("party-section");
+  $details.classList.add("party-section");
   $details.innerHTML = `
       <h3>${selectedParty.name}</h3>
       <p>${selectedParty.description}</p>
